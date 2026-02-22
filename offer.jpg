@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر عمار | Natural Luxury</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--gold:#c6a75e;
+--dark:#111;
+--light:#f4f1ea;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:'Cairo',sans-serif;
+background:var(--light);
+color:var(--dark);
+}
+
+/* ===== NAV ===== */
+nav{
+background:var(--dark);
+color:#fff;
+padding:18px;
+text-align:center;
+font-weight:900;
+letter-spacing:2px;
+font-size:22px;
+}
+
+/* ===== HERO ===== */
+.hero{
+height:90vh;
+background:url('https://images.unsplash.com/photo-1606813902738-0f7b3c1d92d2?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:#fff;
+position:relative;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+top:0;left:0;
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+animation:fadeUp 1.5s ease;
+}
+
+.hero h1{
+font-size:55px;
+color:var(--gold);
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:25px;
+}
+
+.hero button{
+background:var(--gold);
+border:none;
+padding:15px 45px;
+font-size:18px;
+border-radius:40px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.hero button:hover{
+background:#e5c57d;
+transform:scale(1.05);
+}
+
+/* ===== PRODUCTS ===== */
+.section{
+padding:80px 5%;
+}
+
+.section h2{
+text-align:center;
+font-size:36px;
+margin-bottom:60px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+}
+
+.card{
+background:#fff;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 15px 40px rgba(0,0,0,0.12);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-12px);
+}
+
+.card img{
+width:100%;
+height:280px;
+object-fit:cover;
+transition:0.4s;
+}
+
+.card:hover img{
+transform:scale(1.08);
+}
+
+.card-content{
+padding:25px;
+text-align:center;
+}
+
+.card h3{
+margin-bottom:10px;
+font-size:24px;
+}
+
+.stars{
+color:#f4b400;
+margin-bottom:10px;
+}
+
+.price{
+font-size:26px;
+font-weight:900;
+color:var(--gold);
+margin-bottom:15px;
+}
+
+.add-btn{
+background:var(--dark);
+color:#fff;
+padding:12px 35px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.add-btn:hover{
+background:var(--gold);
+color:#000;
+}
+
+/* ===== FOOTER ===== */
+footer{
+margin-top:80px;
+background:var(--dark);
+color:#fff;
+text-align:center;
+padding:25px;
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(50px)}
+to{opacity:1;transform:translateY(0)}
+}
+</style>
+</head>
+
+<body>
+
+<nav>متجر عمار | Premium Collection</nav>
+
+<section class="hero">
+<div class="hero-content">
+<h1>جودة طبيعية... فخامة حقيقية</h1>
+<p>أفضل أنواع السدر والحناء المختارة بعناية</p>
+<button onclick="scrollToProducts()">تسوق الآن</button>
+</div>
+</section>
+
+<section class="section" id="products">
+<h2>منتجاتنا</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1622480916113-3f9b89e0ee1d?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>سدر طبيعي فاخر</h3>
+<div class="stars">★★★★★</div>
+<div class="price">39 ريال</div>
+<button class="add-btn">أضف للسلة</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>حناء نقية 100%</h3>
+<div class="stars">★★★★★</div>
+<div class="price">39 ريال</div>
+<button class="add-btn">أضف للسلة</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1598514982845-7c9d87b1c7b4?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>مشاط أصلي</h3>
+<div class="stars">★★★★☆</div>
+<div class="price">39 ريال</div>
+<button class="add-btn">أضف للسلة</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 متجر عمار - جميع الحقوق محفوظة
+</footer>
+
+<script>
+function scrollToProducts(){
+document.getElementById("products").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
